@@ -252,6 +252,7 @@ class ThreadedWSGIServerReloadable(LoggingBaseWSGIServerMixIn, werkzeug.serving.
             self.reload_socket = False
             super(ThreadedWSGIServerReloadable, self).server_bind()
             _logger.info('HTTP service (werkzeug) running on %s:%s', self.server_name, self.server_port)
+            _logger.info('Hello Yahya! This is my first code change in Odoo!')
 
     def server_activate(self):
         if not self.reload_socket:
